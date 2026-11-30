@@ -1,6 +1,6 @@
-# Learning radar, 2026-11-27
+# Learning radar, 2026-11-30
 
-10,310 courses, training programmes and degrees worth a look, out of 21,121 collected. 191 are new this week and 16 have a deadline in the next three weeks.
+10,289 courses, training programmes and degrees worth a look, out of 21,135 collected. 245 are new this week and 14 have a deadline in the next three weeks.
 
 **[Open the dashboard](https://girimohan.github.io/learning-radar/)** to filter by goal, field, cost, place and language.
 
@@ -12,20 +12,18 @@
 - 🇸🇪 **[Applied Artificial Intelligence (AI)](https://www.hh.se/rest-api/redirect-education-url/en/a1577d14-4868-11f1-893a-1e48d5ed4256)**, Halmstad University · Degree · Free for EU/EEA citizens · Halmstad, Sweden · deadline 2027-01-15 · **95**
 - 🇸🇪 **[Master in AI and Automation (1 year)](https://www.hv.se/en/education/uid/ba5595e0-10b2-11f1-a595-2099b7b04bbf)**, University West · Degree · Free for EU/EEA citizens · Trollhättan, Sweden · deadline 2027-01-15 · **95**
 - 🇸🇪 **[Master in AI and Automation (2 years)](https://www.hv.se/en/education/uid/6427cb3d-10cf-11f1-a595-2099b7b04bbf)**, University West · Degree · Free for EU/EEA citizens · Trollhättan, Sweden · deadline 2027-01-15 · **95**
+- 🇸🇪 **[Master in Applied Economics and Data Analysis](https://ju.se/en/education/our-programmes/masters-programmes/master-in-applied-economics-and-data-analysis-jamia/applied-economics-and-data-analysis-autumn-2027-ml032)**, Jönköping University · Degree · Free for EU/EEA citizens · Jönköping, Sweden · deadline 2027-02-22 · **95**
 - 🇸🇪 **[Master in Manufacturing Engineering (1 year)](https://www.hv.se/en/education/uid/f5976c67-1185-11f1-a595-2099b7b04bbf)**, University West · Degree · Free for EU/EEA citizens · Trollhättan, Sweden · deadline 2027-01-15 · **94**
 - 🇸🇪 **[Master in Manufacturing Engineering (2 years)](https://www.hv.se/en/education/uid/d97678d2-1236-11f1-9568-fafecbe641a2)**, University West · Degree · Free for EU/EEA citizens · Trollhättan, Sweden · deadline 2027-01-15 · **94**
 - 🇸🇪 **[Master in Robotics and Automation (1 year)](https://www.hv.se/en/education/uid/b69e755a-1097-11f1-a595-2099b7b04bbf)**, University West · Degree · Free for EU/EEA citizens · Trollhättan, Sweden · deadline 2027-01-15 · **94**
 - 🇸🇪 **[Master in Robotics and Automation (2 years)](https://www.hv.se/en/education/uid/24c188f8-1099-11f1-a595-2099b7b04bbf)**, University West · Degree · Free for EU/EEA citizens · Trollhättan, Sweden · deadline 2027-01-15 · **94**
 - 🇸🇪 **[Study Programme in IT, Project management and ERP Systems](https://www.kau.se/en/education/programmes-and-courses/programmes/SGIPA?occasion=80997)**, Karlstad University · Degree · Free for EU/EEA citizens · Online (Sweden) · deadline 2027-04-15 · **93**
+- 🇸🇪 **[Specialist Nursing Programme, with Specialism in Primary Health Care](https://lnu.se/en/education)**, Linnaeus University (Kalmar Växjö) · Degree · Free for EU/EEA citizens · Kalmar, Sweden · deadline 2027-03-15 · **92**
 - 🇸🇪 **[Early Years Education Programme, Experience-based](https://www.mdu.se/utbildning/program/GFER1?l=en)**, Mälardalen University · Degree · Free for EU/EEA citizens · Eskilstuna, Sweden · deadline 2027-04-15 · **92**
 - 🇸🇪 **[Vocational Teacher Programme](https://lnu.se/en/education)**, Linnaeus University (Kalmar Växjö) · Degree · Free for EU/EEA citizens · Växjö, Sweden · deadline 2027-04-15 · **92**
-- 🇸🇪 **[Swedish as a second language (1-30hp) Primary Education grades, included in Lärarlyftet](https://www.hv.se/utbildning/uid/ba1d9861-a13b-11f1-9d7c-ef3a652c4209)**, University West · Course · Free · Web-based distance learning, Sweden · deadline 2027-01-30 · **92**
-- 🇸🇪 **[Swedish as a Second Language for Secondary Education Teachers](https://www.hv.se/utbildning/uid/94d1734c-a13c-11f1-9d7c-ef3a652c4209)**, University West · Course · Free · Web-based distance learning, Sweden · deadline 2027-01-30 · **92**
 
 ## Deadlines coming up
 
-- 🇸🇪 **[Teaching Proficiency in Theory and Practice (USP) – Primary School and After School Recreation.](https://mau.se/sok-utbildning/kurser/RC720U/)**, Malmö University · Course · Free · Malmö, Sweden · deadline 2026-11-27 · **90**
-- 🇸🇪 **[Sustainability - Design and Production of Electronics in Electrical Vehicle](https://www.hv.se/utbildning/uid/862abeac-0da1-11f1-bf4f-d64a1a1d4914)**, University West · Course · Free for EU/EEA citizens · Web-based distance learning, Sweden · deadline 2026-11-27 · **86**
 - 🇸🇪 **[Speldesigner](https://gritgames.se/speldesigner/)**, Grit Academy · Vocational qualification · Free · Online (Sweden) · deadline 2026-11-30 · **90**
 - 🇸🇪 **[Cybersecurity Compliance](https://www.hv.se/en/utbildningstillfalle?uid=/2aa9b0e7-4d12-11f1-9653-0c2494344158)**, University West · Course · Free for EU/EEA citizens · Web-based distance learning, Sweden · deadline 2026-11-30 · **87**
 - 🇸🇪 **[Specialist, industriell mätteknik](https://kunskapscompaniet.se/utbildning/industriell-matteknik/)**, Kunskapscompaniet Ankaret Aktiebolag · Vocational qualification · Free · Eskilstuna, Sweden · deadline 2026-11-30 · **85**
@@ -36,6 +34,8 @@
 - 🇸🇪 **[Basic medical Acupuncture](https://www.ltu.se/en/education/course/f00/f0019h-basic-medical-acupuncture)**, Luleå University of Technology · Course · Free for EU/EEA citizens · Luleå, Sweden · deadline 2026-12-01 · **85**
 - 🇸🇪 **[Pathway Year English](https://ju.se/en/study-at-ju/our-programmes/pathway-programmes/how-to-apply---pathway.html)**, Jönköping University · Degree · Free for EU/EEA citizens · Gränna, Sweden · deadline 2026-12-01 · **84**
 - 🇸🇪 **[Pathway Year General](https://ju.se/en/study-at-ju/our-programmes/pathway-programmes/how-to-apply---pathway.html)**, Jönköping University · Degree · Free for EU/EEA citizens · Gränna, Sweden · deadline 2026-12-01 · **84**
+- 🇸🇪 **[Concurrent Programming](https://www.mau.se/instance/45b927a3-af4d-11f0-a2d9-d8333a7b420f)**, Malmö University · Course · Free for EU/EEA citizens · Malmö, Sweden · deadline 2026-12-06 · **85**
+- 🇸🇪 **[Programming in C#, I](https://www.mau.se/instance/c38f342a-439b-11f1-9bfb-c8fd9ca940c5)**, Malmö University · Course · Free for EU/EEA citizens · Flexibel (Flexible), Sweden · deadline 2026-12-06 · **85**
 
 ## Free training and courses in Finland, application open now
 
@@ -50,9 +50,9 @@ Jotpa-funded training for working-age adults and labour market training for jobs
 - 🇫🇮 **[Tekoälyn hyödyntämisosaaminen matkailu- ja ravintola-alalla (Jotpa)](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000009810)**, Minna Learning Oy · Professional training · Free (publicly funded) · Online (Helsinki, Finland) · **91**
 - 🇫🇮 **[Tekoälyn hyödyntämisosaaminen puhtaus-, kiinteistöpalvelu-, ja isännöintialoilla (Jotpa)](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000009811)**, Minna Learning Oy · Professional training · Free (publicly funded) · Online (Helsinki, Finland) · **91**
 - 🇫🇮 **[Tekoälyohjatulla tuotannolla säästöjä, tehokkuutta ja vastuullisuutta, JOTPA](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000013286)**, Taitotalo · Professional training · Free (publicly funded) · Online (Helsinki, Finland) · **91**
+- 🇫🇮 **[Teollisuusrobotiikkaa yrityksille](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000011790)**, Turku University of Applied Sciences · Course · Free (publicly funded) · Online (Turku, Finland) · **90**
 - 🇫🇮 **[AkkuPro – Akkualan prosessi- ja turvallisuusosaaminen (JOTPA)](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000013209)**, Taitotalo · Professional training · Free (publicly funded) · Online (Helsinki, Finland) · **90**
 - 🇫🇮 **[ASOKA Ajoneuvo- ja akkualan sähköisen osaamisen kehittäminen (JOTPA)](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000012879)**, Vamia · Professional training · Free (publicly funded) · Online (Vaasa, Finland) · **90**
-- 🇫🇮 **[Aurinkovoimahankkeet -verkkokoulutus](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000012814)**, Aava & Bang Oy · Professional training · Free (publicly funded) · Online (Jyväskylä, Finland) · **90**
 
 ## Free vocational training in Sweden and Norway
 
@@ -78,7 +78,7 @@ Swedish higher vocational education (YH) and labour market training, folk high s
 - 🇫🇮 **[Doctoral Programme in Engineering Science, LUT University](https://opintopolku.fi/konfo/en/koulutus/1.2.246.562.13.00000000000000000644)**, Lappeenranta-Lahti University of Technology LUT · Degree · Free · Online (Lappeenranta, Finland) · **98**
 - 🇫🇮 **[Insinööri (ylempi AMK), maanmittaustekniikka, Metropolia Ammattikorkeakoulu](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000001553)**, Metropolia University of Applied Sciences · Degree · Free · Online (Helsinki, Finland) · **98**
 - 🇫🇮 **[Doctoral Programme in Business and Management, LUT University](https://opintopolku.fi/konfo/en/koulutus/1.2.246.562.13.00000000000000000620)**, Lappeenranta-Lahti University of Technology LUT · Degree · Free · Online (Lappeenranta, Finland) · **96**
-- 🇫🇮 **[Tradenomi (AMK), liiketalous](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000000244)**, Laurea University of Applied Sciences + 10 more · Degree · Free · Online (Vantaa, Finland) · **96**
+- 🇫🇮 **[Tradenomi (AMK), liiketalous](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000000244)**, Laurea University of Applied Sciences + 9 more · Degree · Free · Online (Vantaa, Finland) · **96**
 
 ---
 Costs, dates and eligibility come from each provider's listing and can change. Check the course page before you apply.
