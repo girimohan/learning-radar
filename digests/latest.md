@@ -1,6 +1,6 @@
 # Learning radar, 2026-12-07
 
-10,346 courses, training programmes and degrees worth a look, out of 21,092 collected. 473 are new this week and 1 have a deadline in the next three weeks.
+10,346 courses, training programmes and degrees worth a look, out of 21,108 collected. 517 are new this week and 3 have a deadline in the next three weeks.
 
 **[Open the dashboard](https://girimohan.github.io/learning-radar/)** to filter by goal, field, cost, place and language.
 
@@ -24,6 +24,8 @@
 
 ## Deadlines coming up
 
+- 🇸🇪 **[Methods for Evidence-Based Nursing II](http://www.du.se/redirect/course.aspx?language=en&code=GVÅ387&applicationcode=H3NUA)**, Dalarna University · Course · Free for EU/EEA citizens · Falun, Sweden · deadline 2026-12-10 · **85**
+- 🇸🇪 **[Leadership and Teamwork](http://www.du.se/redirect/course.aspx?language=en&code=GVÅ2S3&applicationcode=H3NUD)**, Dalarna University · Course · Free for EU/EEA citizens · Falun, Sweden · deadline 2026-12-10 · **82**
 - 🇸🇪 **[Advanced dental materials](https://www.gu.se/en/study-gothenburg/7f7541de-b273-11f1-ae39-af21e21b4400)**, University of Gothenburg · Course · Free for EU/EEA citizens · Online (Sweden) · deadline 2026-12-15 · **88**
 
 ## Free training and courses in Finland, application open now
