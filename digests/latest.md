@@ -1,11 +1,17 @@
-# Learning radar, 2026-12-07
+# Learning radar, 2026-12-09
 
-10,346 courses, training programmes and degrees worth a look, out of 21,108 collected. 517 are new this week and 3 have a deadline in the next three weeks.
+10,564 courses, training programmes and degrees worth a look, out of 21,312 collected. 810 are new this week and 4 have a deadline in the next three weeks.
 
 **[Open the dashboard](https://girimohan.github.io/learning-radar/)** to filter by goal, field, cost, place and language.
 
 ## New this week
 
+- 🇫🇮 **[Biochemistry and Molecular Medicine, Doctor (3–4 years)](https://opintopolku.fi/konfo/en/koulutus/1.2.246.562.13.00000000000000002188)**, University of Oulu · Degree · Free · Online (Finland) · **100**
+- 🇫🇮 **[Information technology and Electrical Engineering, Doctor (3–4 years)](https://opintopolku.fi/konfo/en/koulutus/1.2.246.562.13.00000000000000011998)**, University of Oulu · Degree · Free · Online (Finland) · **100**
+- 🇫🇮 **[Medicine, Dentistry and Health Sciences, Doctor (3–4 years)](https://opintopolku.fi/konfo/en/koulutus/1.2.246.562.13.00000000000000011995)**, University of Oulu · Degree · Free · Online (Finland) · **100**
+- 🇸🇪 **[Postgraduate Program in Specialist Nursing – Mental Health Care](https://www.mchs.se/arkiv/utbildning/utbildning/specialistsjukskoterska-inriktning-psykiatrisk-vard.html)**, Ersta Sköndal University College · Degree · Free · Stockholm, Sweden · deadline 2027-03-15 · **100**
+- 🇸🇪 **[Postgraduate Program in Specialist Nursing – Nursing care at home](https://www.mchs.se/arkiv/utbildning/utbildning/halso--och-sjukvardskuratorprogrammet.html)**, Ersta Sköndal University College · Degree · Free · Stockholm, Sweden · deadline 2027-03-15 · **100**
+- 🇸🇪 **[Postgraduate Program in Specialist Nursing-Primary Health Care](https://www.mchs.se/arkiv/utbildning/utbildning/specialistsjukskoterskainriktning-distriktsskoterska.html)**, Ersta Sköndal University College · Degree · Free · Stockholm, Sweden · deadline 2027-03-15 · **100**
 - 🇫🇮 **[Restonomi (ylempi AMK), palveluliiketoiminnan johtaminen ja kehittäminen](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000000642)**, Haaga-Helia University of Applied Sciences · Degree · Free · Online (Helsinki, Finland) · **100**
 - 🇫🇮 **[Sosiaali- ja terveysalan ylempi AMK, asiantuntijasairaanhoitaja](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000011223)**, Turku University of Applied Sciences · Degree · Free · Online (Finland) · **100**
 - 🇫🇮 **[Sosiaali- ja terveysalan ylempi AMK, erityissosiaaliohjaus](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000001301)**, Turku University of Applied Sciences · Degree · Free · Online (Finland) · **100**
@@ -15,18 +21,13 @@
 - 🇫🇮 **[Sosiaali- ja terveysalan ylempi AMK, terveyden edistäminen, verkko-opinnot](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000001665)**, Turku University of Applied Sciences · Degree · Free · Online (Finland) · **100**
 - 🇫🇮 **[Sosiaali- ja terveysalan ylempi AMK, terveyden ja hyvinvoinnin edistäminen, verkko-opinnot](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000012011)**, Turku University of Applied Sciences · Degree · Free · Online (Finland) · **100**
 - 🇫🇮 **[Sosiaali- ja terveysalan ylempi AMK, terveysteknologia](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000001538)**, Turku University of Applied Sciences · Degree · Free · Online (Finland) · **100**
-- 🇫🇮 **[Sosiaali- ja terveysalan ylempi AMK, toimintaterapian asiantuntija, verkko-opinnot](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000009567)**, Turku University of Applied Sciences · Degree · Free · Online (Finland) · **100**
-- 🇫🇮 **[Insinööri (ylempi AMK), energiatekniikka](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000011174)**, Turku University of Applied Sciences · Degree · Free · Online (Finland) · **100**
-- 🇫🇮 **[Tradenomi (ylempi AMK), taide- ja kulttuurialan johtaminen](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000001799)**, Turku University of Applied Sciences · Degree · Free · Online (Finland) · **97**
-- 🇫🇮 **[Tradenomi (ylempi AMK), talous ja johtaminen julkishallinnossa](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000010216)**, Tampere University of Applied Sciences + 3 more · Degree · Free · Online (Finland) · **97**
-- 🇫🇮 **[Insinööri (ylempi AMK), terveysteknologia](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000001649)**, Turku University of Applied Sciences · Degree · Free · Finland · **96**
-- 🇫🇮 **[Sosiaali- ja terveysalan ylempi AMK, kliininen asiantuntija, mielenterveys ja päihdetyö](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000002206)**, Turku University of Applied Sciences · Degree · Free · Finland · **96**
 
 ## Deadlines coming up
 
 - 🇸🇪 **[Methods for Evidence-Based Nursing II](http://www.du.se/redirect/course.aspx?language=en&code=GVÅ387&applicationcode=H3NUA)**, Dalarna University · Course · Free for EU/EEA citizens · Falun, Sweden · deadline 2026-12-10 · **85**
 - 🇸🇪 **[Leadership and Teamwork](http://www.du.se/redirect/course.aspx?language=en&code=GVÅ2S3&applicationcode=H3NUD)**, Dalarna University · Course · Free for EU/EEA citizens · Falun, Sweden · deadline 2026-12-10 · **82**
 - 🇸🇪 **[Advanced dental materials](https://www.gu.se/en/study-gothenburg/7f7541de-b273-11f1-ae39-af21e21b4400)**, University of Gothenburg · Course · Free for EU/EEA citizens · Online (Sweden) · deadline 2026-12-15 · **88**
+- 🇸🇪 **[Art Education II for Teacher Education Students, Part A](http://www.du.se/redirect/course.aspx?language=en&code=GBP3MK&applicationcode=V3UY3)**, Dalarna University · Course · Free for EU/EEA citizens · Falun, Sweden · deadline 2026-12-28 · **84**
 
 ## Free training and courses in Finland, application open now
 
@@ -56,20 +57,20 @@ Swedish higher vocational education (YH) and labour market training, folk high s
 - 🇸🇪 **[Specialistundersköterska inom vård och omsorg av äldre](https://consensum-yh.se/)**, Consensum YH L · Vocational qualification · Free · Online (Sweden) · **94**
 - 🇸🇪 **[Systemutvecklare .NET](https://yh.se/utbildningar/systemutvecklare-net/)**, YH Akademin AB · Vocational qualification · Free · Online (Stockholm, Sweden) · **94**
 - 🇸🇪 **[Webbutvecklare inriktning e-handel](https://gritacademy.se/webbutvecklare-inriktning-e-handel/)**, Grit Academy · Vocational qualification · Free · Online (Sweden) · **94**
+- 🇸🇪 **[Anläggningsingenjör hållbart byggande](https://yh.se/utbildningar/anlaggningsingenjor-hallbart-byggande/)**, YH Akademin AB · Vocational qualification · Free · Online (Sweden) · deadline 2027-04-15 · **93**
 - 🇸🇪 **[Elkraftsingenjör](https://yh.se/utbildningar/elkraftsingenjor/)**, YH Akademin AB · Vocational qualification · Free · Online (Sweden) · **93**
 - 🇸🇪 **[Elnätsberedare med elkraftteknik](https://amsac.se/project/projektledare-beredare-med-elnatsautomation-15-ar/)**, Amsac AB · Vocational qualification · Free · Online (Sweden) · **93**
-- 🇸🇪 **[Hållbar Produktionsutveckling Industri 4.0](https://yh.se)**, YH Akademin AB · Vocational qualification · Free · Online (Sweden) · **93**
 
 ## Degrees taught in English with no tuition (for EU/EEA citizens at least)
 
 - 🇫🇮 **[Restonomi (ylempi AMK), palveluliiketoiminnan johtaminen ja kehittäminen](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000000642)**, Haaga-Helia University of Applied Sciences · Degree · Free · Online (Helsinki, Finland) · **100**
+- 🇫🇮 **[Tradenomi (ylempi AMK), liiketoiminnan teknologiat](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000001058)**, Haaga-Helia University of Applied Sciences · Degree · Free · Online (Helsinki, Finland) · **100**
 - 🇫🇮 **[Sosiaali- ja terveysala (ylempi AMK), kliininen asiantuntijuus, bioanalyytikko, Metropolia Ammattikorkeakoulu](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000010857)**, Metropolia University of Applied Sciences · Degree · Free · Online (Helsinki, Finland) · **100**
 - 🇫🇮 **[Sosiaali- ja terveysala (ylempi AMK), kliininen asiantuntijuus, optometria, Metropolia Ammattikorkeakoulu](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000010862)**, Metropolia University of Applied Sciences · Degree · Free · Online (Helsinki, Finland) · **100**
 - 🇫🇮 **[Doctoral Programme in Energy Systems, LUT University](https://opintopolku.fi/konfo/en/koulutus/1.2.246.562.13.00000000000000000640)**, Lappeenranta-Lahti University of Technology LUT · Degree · Free · Online (Lappeenranta, Finland) · **98**
 - 🇫🇮 **[Doctoral Programme in Engineering Science, LUT University](https://opintopolku.fi/konfo/en/koulutus/1.2.246.562.13.00000000000000000644)**, Lappeenranta-Lahti University of Technology LUT · Degree · Free · Online (Lappeenranta, Finland) · **98**
 - 🇫🇮 **[Insinööri (ylempi AMK), maanmittaustekniikka, Metropolia Ammattikorkeakoulu](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000001553)**, Metropolia University of Applied Sciences · Degree · Free · Online (Helsinki, Finland) · **98**
 - 🇫🇮 **[Doctoral Programme in Business and Management, LUT University](https://opintopolku.fi/konfo/en/koulutus/1.2.246.562.13.00000000000000000620)**, Lappeenranta-Lahti University of Technology LUT · Degree · Free · Online (Lappeenranta, Finland) · **96**
-- 🇫🇮 **[Tradenomi (AMK), liiketalous](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000000244)**, Laurea University of Applied Sciences + 10 more · Degree · Free · Online (Vantaa, Finland) · **96**
 
 ---
 Costs, dates and eligibility come from each provider's listing and can change. Check the course page before you apply.
