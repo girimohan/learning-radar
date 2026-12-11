@@ -1,18 +1,18 @@
-# Learning radar, 2026-12-09
+# Learning radar, 2026-12-11
 
-10,564 courses, training programmes and degrees worth a look, out of 21,312 collected. 810 are new this week and 4 have a deadline in the next three weeks.
+10,558 courses, training programmes and degrees worth a look, out of 23,392 collected. 1,025 are new this week and 8 have a deadline in the next three weeks.
 
 **[Open the dashboard](https://girimohan.github.io/learning-radar/)** to filter by goal, field, cost, place and language.
 
 ## New this week
 
 - 🇫🇮 **[Biochemistry and Molecular Medicine, Doctor (3–4 years)](https://opintopolku.fi/konfo/en/koulutus/1.2.246.562.13.00000000000000002188)**, University of Oulu · Degree · Free · Online (Finland) · **100**
+- 🇫🇮 **[Ikääntyneiden hoidon ja kuntoutumisen osaamisala](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000014272)**, Sataedu · Vocational qualification · Free · Online (Kokemäki, Finland) · **100**
 - 🇫🇮 **[Information technology and Electrical Engineering, Doctor (3–4 years)](https://opintopolku.fi/konfo/en/koulutus/1.2.246.562.13.00000000000000011998)**, University of Oulu · Degree · Free · Online (Finland) · **100**
 - 🇫🇮 **[Medicine, Dentistry and Health Sciences, Doctor (3–4 years)](https://opintopolku.fi/konfo/en/koulutus/1.2.246.562.13.00000000000000011995)**, University of Oulu · Degree · Free · Online (Finland) · **100**
 - 🇸🇪 **[Postgraduate Program in Specialist Nursing – Mental Health Care](https://www.mchs.se/arkiv/utbildning/utbildning/specialistsjukskoterska-inriktning-psykiatrisk-vard.html)**, Ersta Sköndal University College · Degree · Free · Stockholm, Sweden · deadline 2027-03-15 · **100**
 - 🇸🇪 **[Postgraduate Program in Specialist Nursing – Nursing care at home](https://www.mchs.se/arkiv/utbildning/utbildning/halso--och-sjukvardskuratorprogrammet.html)**, Ersta Sköndal University College · Degree · Free · Stockholm, Sweden · deadline 2027-03-15 · **100**
 - 🇸🇪 **[Postgraduate Program in Specialist Nursing-Primary Health Care](https://www.mchs.se/arkiv/utbildning/utbildning/specialistsjukskoterskainriktning-distriktsskoterska.html)**, Ersta Sköndal University College · Degree · Free · Stockholm, Sweden · deadline 2027-03-15 · **100**
-- 🇫🇮 **[Restonomi (ylempi AMK), palveluliiketoiminnan johtaminen ja kehittäminen](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000000642)**, Haaga-Helia University of Applied Sciences · Degree · Free · Online (Helsinki, Finland) · **100**
 - 🇫🇮 **[Sosiaali- ja terveysalan ylempi AMK, asiantuntijasairaanhoitaja](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000011223)**, Turku University of Applied Sciences · Degree · Free · Online (Finland) · **100**
 - 🇫🇮 **[Sosiaali- ja terveysalan ylempi AMK, erityissosiaaliohjaus](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000001301)**, Turku University of Applied Sciences · Degree · Free · Online (Finland) · **100**
 - 🇫🇮 **[Sosiaali- ja terveysalan ylempi AMK, gerontologinen asiantuntijuus](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000000301)**, Turku University of Applied Sciences · Degree · Free · Online (Finland) · **100**
@@ -24,10 +24,14 @@
 
 ## Deadlines coming up
 
-- 🇸🇪 **[Methods for Evidence-Based Nursing II](http://www.du.se/redirect/course.aspx?language=en&code=GVÅ387&applicationcode=H3NUA)**, Dalarna University · Course · Free for EU/EEA citizens · Falun, Sweden · deadline 2026-12-10 · **85**
-- 🇸🇪 **[Leadership and Teamwork](http://www.du.se/redirect/course.aspx?language=en&code=GVÅ2S3&applicationcode=H3NUD)**, Dalarna University · Course · Free for EU/EEA citizens · Falun, Sweden · deadline 2026-12-10 · **82**
+- 🇸🇪 **[Computer Science, Second Cycle, AI and Cybersecurity](https://www.oru.se/english/study/courses/course/computer-science-second-cycle-ai-and-cybersecurity-dt722a)**, Örebro University · Course · Free for EU/EEA citizens · Online (Sweden) · deadline 2026-12-11 · **88**
+- 🇸🇪 **[Business Administration, Basic Course](https://www.oru.se/utbildning/kurser/kurs/foretagsekonomi-grundkurs-fe108g)**, Örebro University · Course · Free for EU/EEA citizens · Örebro, Sweden · deadline 2026-12-11 · **88**
 - 🇸🇪 **[Advanced dental materials](https://www.gu.se/en/study-gothenburg/7f7541de-b273-11f1-ae39-af21e21b4400)**, University of Gothenburg · Course · Free for EU/EEA citizens · Online (Sweden) · deadline 2026-12-15 · **88**
+- 🇸🇪 **[Sound Engineering II, Basic Course](https://www.oru.se/utbildning/kurser/kurs/ljudteknik-ii-mg1013)**, Örebro University · Course · Free for EU/EEA citizens · Online (Sweden) · deadline 2026-12-18 · **89**
 - 🇸🇪 **[Art Education II for Teacher Education Students, Part A](http://www.du.se/redirect/course.aspx?language=en&code=GBP3MK&applicationcode=V3UY3)**, Dalarna University · Course · Free for EU/EEA citizens · Falun, Sweden · deadline 2026-12-28 · **84**
+- 🇸🇪 **[Later stage Master’s Programme in Physiotherapy](https://www.du.se/laterstage)**, Dalarna University · Degree · Free for EU/EEA citizens · Falun, Sweden · deadline 2026-12-31 · **98**
+- 🇸🇪 **[History III for Teacher Students for Upper Seconday School](http://www.du.se/redirect/course.aspx?language=en&code=GHI3JX&applicationcode=V3SRZ)**, Dalarna University · Course · Free for EU/EEA citizens · Falun, Sweden · deadline 2026-12-31 · **84**
+- 🇸🇪 **[Basic course in Swedish for teacher training](http://www.du.se/redirect/course.aspx?language=en&code=BSV22A&applicationcode=V3TNJ)**, Dalarna University · Course · Free · Falun, Sweden · deadline 2026-12-31 · **82**
 
 ## Free training and courses in Finland, application open now
 
@@ -63,7 +67,6 @@ Swedish higher vocational education (YH) and labour market training, folk high s
 
 ## Degrees taught in English with no tuition (for EU/EEA citizens at least)
 
-- 🇫🇮 **[Restonomi (ylempi AMK), palveluliiketoiminnan johtaminen ja kehittäminen](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000000642)**, Haaga-Helia University of Applied Sciences · Degree · Free · Online (Helsinki, Finland) · **100**
 - 🇫🇮 **[Tradenomi (ylempi AMK), liiketoiminnan teknologiat](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000001058)**, Haaga-Helia University of Applied Sciences · Degree · Free · Online (Helsinki, Finland) · **100**
 - 🇫🇮 **[Sosiaali- ja terveysala (ylempi AMK), kliininen asiantuntijuus, bioanalyytikko, Metropolia Ammattikorkeakoulu](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000010857)**, Metropolia University of Applied Sciences · Degree · Free · Online (Helsinki, Finland) · **100**
 - 🇫🇮 **[Sosiaali- ja terveysala (ylempi AMK), kliininen asiantuntijuus, optometria, Metropolia Ammattikorkeakoulu](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000010862)**, Metropolia University of Applied Sciences · Degree · Free · Online (Helsinki, Finland) · **100**
@@ -71,6 +74,7 @@ Swedish higher vocational education (YH) and labour market training, folk high s
 - 🇫🇮 **[Doctoral Programme in Engineering Science, LUT University](https://opintopolku.fi/konfo/en/koulutus/1.2.246.562.13.00000000000000000644)**, Lappeenranta-Lahti University of Technology LUT · Degree · Free · Online (Lappeenranta, Finland) · **98**
 - 🇫🇮 **[Insinööri (ylempi AMK), maanmittaustekniikka, Metropolia Ammattikorkeakoulu](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000001553)**, Metropolia University of Applied Sciences · Degree · Free · Online (Helsinki, Finland) · **98**
 - 🇫🇮 **[Doctoral Programme in Business and Management, LUT University](https://opintopolku.fi/konfo/en/koulutus/1.2.246.562.13.00000000000000000620)**, Lappeenranta-Lahti University of Technology LUT · Degree · Free · Online (Lappeenranta, Finland) · **96**
+- 🇫🇮 **[Restonomi (ylempi AMK), palveluliiketoiminnan johtaminen ja kehittäminen](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000000642)**, Haaga-Helia University of Applied Sciences · Degree · Free · Online (Helsinki, Finland) · **96**
 
 ---
 Costs, dates and eligibility come from each provider's listing and can change. Check the course page before you apply.
