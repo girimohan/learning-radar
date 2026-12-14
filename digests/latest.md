@@ -1,6 +1,6 @@
-# Learning radar, 2026-12-11
+# Learning radar, 2026-12-14
 
-10,558 courses, training programmes and degrees worth a look, out of 23,392 collected. 1,025 are new this week and 8 have a deadline in the next three weeks.
+10,556 courses, training programmes and degrees worth a look, out of 24,383 collected. 1,294 are new this week and 8 have a deadline in the next three weeks.
 
 **[Open the dashboard](https://girimohan.github.io/learning-radar/)** to filter by goal, field, cost, place and language.
 
@@ -24,20 +24,19 @@
 
 ## Deadlines coming up
 
-- 🇸🇪 **[Computer Science, Second Cycle, AI and Cybersecurity](https://www.oru.se/english/study/courses/course/computer-science-second-cycle-ai-and-cybersecurity-dt722a)**, Örebro University · Course · Free for EU/EEA citizens · Online (Sweden) · deadline 2026-12-11 · **88**
-- 🇸🇪 **[Business Administration, Basic Course](https://www.oru.se/utbildning/kurser/kurs/foretagsekonomi-grundkurs-fe108g)**, Örebro University · Course · Free for EU/EEA citizens · Örebro, Sweden · deadline 2026-12-11 · **88**
 - 🇸🇪 **[Advanced dental materials](https://www.gu.se/en/study-gothenburg/7f7541de-b273-11f1-ae39-af21e21b4400)**, University of Gothenburg · Course · Free for EU/EEA citizens · Online (Sweden) · deadline 2026-12-15 · **88**
 - 🇸🇪 **[Sound Engineering II, Basic Course](https://www.oru.se/utbildning/kurser/kurs/ljudteknik-ii-mg1013)**, Örebro University · Course · Free for EU/EEA citizens · Online (Sweden) · deadline 2026-12-18 · **89**
 - 🇸🇪 **[Art Education II for Teacher Education Students, Part A](http://www.du.se/redirect/course.aspx?language=en&code=GBP3MK&applicationcode=V3UY3)**, Dalarna University · Course · Free for EU/EEA citizens · Falun, Sweden · deadline 2026-12-28 · **84**
 - 🇸🇪 **[Later stage Master’s Programme in Physiotherapy](https://www.du.se/laterstage)**, Dalarna University · Degree · Free for EU/EEA citizens · Falun, Sweden · deadline 2026-12-31 · **98**
 - 🇸🇪 **[History III for Teacher Students for Upper Seconday School](http://www.du.se/redirect/course.aspx?language=en&code=GHI3JX&applicationcode=V3SRZ)**, Dalarna University · Course · Free for EU/EEA citizens · Falun, Sweden · deadline 2026-12-31 · **84**
-- 🇸🇪 **[Basic course in Swedish for teacher training](http://www.du.se/redirect/course.aspx?language=en&code=BSV22A&applicationcode=V3TNJ)**, Dalarna University · Course · Free · Falun, Sweden · deadline 2026-12-31 · **82**
+- 🇸🇪 **[International Master's Programme in Innovative Medicine](https://www.uu.se/en/study/programme?query=MIM2M)**, Uppsala University · Degree · Free for EU/EEA citizens · Uppsala, Sweden · deadline 2027-01-04 · **95**
+- 🇸🇪 **[Research Design and Research Method for Social Work](http://www.du.se/redirect/course.aspx?language=en&code=ASA26U&applicationcode=V3RQS)**, Dalarna University · Course · Free for EU/EEA citizens · Falun, Sweden · deadline 2027-01-04 · **85**
+- 🇸🇪 **[Swedish Language, Culture and Society V](https://www.mau.se/instance/3b751a8f-59c7-11f1-a257-0becf10e4232)**, Malmö University · Course · Free for EU/EEA citizens · Malmö, Sweden · deadline 2027-01-04 · **83**
 
 ## Free training and courses in Finland, application open now
 
 Jotpa-funded training for working-age adults and labour market training for jobseekers first.
 
-- 🇫🇮 **[Energiatehokkuus teollisuudessa -verkkokoulutus](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000012846)**, Aava & Bang Oy · Professional training · Free (publicly funded) · Online (Jyväskylä, Finland) · **94**
 - 🇫🇮 **[Data käytäntöön – osaamista dataohjautuvaan toimintaan ja päätöksentekoon (Jotpa)](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000012959)**, Savon ammattiopisto · Professional training · Free (publicly funded) · Online (Kuopio, Finland) · **91**
 - 🇫🇮 **[DataStart - helppo alku datan hyödyntämiseen mikro- ja pienyrityksissä (5 osp)](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000012961)**, Työtehoseura ry · Professional training · Free (publicly funded) · Online (Nurmijärvi, Finland) · **91**
 - 🇫🇮 **[Tekoälyn hyödyntämisosaaminen ajoneuvoalalla (Jotpa)](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000009809)**, Minna Learning Oy · Professional training · Free (publicly funded) · Online (Helsinki, Finland) · **91**
@@ -49,21 +48,22 @@ Jotpa-funded training for working-age adults and labour market training for jobs
 - 🇫🇮 **[AkkuPro – Akkualan prosessi- ja turvallisuusosaaminen (JOTPA)](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000013209)**, Taitotalo · Professional training · Free (publicly funded) · Online (Helsinki, Finland) · **90**
 - 🇫🇮 **[ASOKA Ajoneuvo- ja akkualan sähköisen osaamisen kehittäminen (JOTPA)](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000012879)**, Vamia · Professional training · Free (publicly funded) · Online (Vaasa, Finland) · **90**
 - 🇫🇮 **[Aurinkovoimahankkeet -verkkokoulutus](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000012814)**, Aava & Bang Oy · Professional training · Free (publicly funded) · Online (Jyväskylä, Finland) · **90**
+- 🇫🇮 **[Energiatehokkuuden parantaminen -verkkokoulutus](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000012857)**, Aava & Bang Oy · Professional training · Free (publicly funded) · Online (Jyväskylä, Finland) · **90**
 
 ## Free vocational training in Sweden and Norway
 
 Swedish higher vocational education (YH) and labour market training, folk high schools, and Norwegian vocational colleges.
 
 - 🇸🇪 **[AI Lead](https://www.berghs.se)**, Berghs School of Communication AB · Vocational qualification · Free · Online (Sweden) · deadline 2027-04-15 · **94**
+- 🇸🇪 **[Informationssäkerhetssamordnare](https://www.tucsweden.se/utbildning/program/informationssakerhetssamordnare-distans-linkoping/)**, TUC Sweden AB - Yrkeshögskola · Vocational qualification · Free · Online (Sweden) · deadline 2027-04-14 · **94**
 - 🇸🇪 **[Specialistundersköterska inom vård och omsorg av äldre](https://consensum-yh.se/utbildningar/)**, Consensum YH S · Vocational qualification · Free · Online (Sweden) · deadline 2027-05-03 · **94**
+- 🇸🇪 **[Webbutvecklare](https://www.tucsweden.se/utbildning/program/webbutvecklare-distans-jonkoping/)**, TUC Sweden AB - Yrkeshögskola · Vocational qualification · Free · Online (Sweden) · deadline 2027-04-14 · **94**
 - 🇸🇪 **[CAD-konstruktör inom plast och mekanik med Generativ AI](https://ingenjorshogskolan.se)**, Ingenjörshögskolan Sverige AB · Vocational qualification · Free · Online (Sweden) · **94**
 - 🇸🇪 **[Cybersecurity Officer](https://www.technigo.io/cybersecurity-bootcamp)**, Technigo AB · Vocational qualification · Free · Online (Sweden) · **94**
 - 🇸🇪 **[Specialistundersköterska inom vård och omsorg av äldre](https://consensum-yh.se/)**, Consensum YH L · Vocational qualification · Free · Online (Sweden) · **94**
 - 🇸🇪 **[Systemutvecklare .NET](https://yh.se/utbildningar/systemutvecklare-net/)**, YH Akademin AB · Vocational qualification · Free · Online (Stockholm, Sweden) · **94**
 - 🇸🇪 **[Webbutvecklare inriktning e-handel](https://gritacademy.se/webbutvecklare-inriktning-e-handel/)**, Grit Academy · Vocational qualification · Free · Online (Sweden) · **94**
 - 🇸🇪 **[Anläggningsingenjör hållbart byggande](https://yh.se/utbildningar/anlaggningsingenjor-hallbart-byggande/)**, YH Akademin AB · Vocational qualification · Free · Online (Sweden) · deadline 2027-04-15 · **93**
-- 🇸🇪 **[Elkraftsingenjör](https://yh.se/utbildningar/elkraftsingenjor/)**, YH Akademin AB · Vocational qualification · Free · Online (Sweden) · **93**
-- 🇸🇪 **[Elnätsberedare med elkraftteknik](https://amsac.se/project/projektledare-beredare-med-elnatsautomation-15-ar/)**, Amsac AB · Vocational qualification · Free · Online (Sweden) · **93**
 
 ## Degrees taught in English with no tuition (for EU/EEA citizens at least)
 
