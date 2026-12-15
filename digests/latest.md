@@ -1,6 +1,6 @@
-# Learning radar, 2026-12-14
+# Learning radar, 2026-12-15
 
-10,556 courses, training programmes and degrees worth a look, out of 24,383 collected. 1,294 are new this week and 8 have a deadline in the next three weeks.
+10,554 courses, training programmes and degrees worth a look, out of 24,011 collected. 1,288 are new this week and 8 have a deadline in the next three weeks.
 
 **[Open the dashboard](https://girimohan.github.io/learning-radar/)** to filter by goal, field, cost, place and language.
 
@@ -13,23 +13,23 @@
 - 🇸🇪 **[Postgraduate Program in Specialist Nursing – Mental Health Care](https://www.mchs.se/arkiv/utbildning/utbildning/specialistsjukskoterska-inriktning-psykiatrisk-vard.html)**, Ersta Sköndal University College · Degree · Free · Stockholm, Sweden · deadline 2027-03-15 · **100**
 - 🇸🇪 **[Postgraduate Program in Specialist Nursing – Nursing care at home](https://www.mchs.se/arkiv/utbildning/utbildning/halso--och-sjukvardskuratorprogrammet.html)**, Ersta Sköndal University College · Degree · Free · Stockholm, Sweden · deadline 2027-03-15 · **100**
 - 🇸🇪 **[Postgraduate Program in Specialist Nursing-Primary Health Care](https://www.mchs.se/arkiv/utbildning/utbildning/specialistsjukskoterskainriktning-distriktsskoterska.html)**, Ersta Sköndal University College · Degree · Free · Stockholm, Sweden · deadline 2027-03-15 · **100**
-- 🇫🇮 **[Sosiaali- ja terveysalan ylempi AMK, asiantuntijasairaanhoitaja](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000011223)**, Turku University of Applied Sciences · Degree · Free · Online (Finland) · **100**
-- 🇫🇮 **[Sosiaali- ja terveysalan ylempi AMK, erityissosiaaliohjaus](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000001301)**, Turku University of Applied Sciences · Degree · Free · Online (Finland) · **100**
-- 🇫🇮 **[Sosiaali- ja terveysalan ylempi AMK, gerontologinen asiantuntijuus](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000000301)**, Turku University of Applied Sciences · Degree · Free · Online (Finland) · **100**
-- 🇫🇮 **[Sosiaali- ja terveysalan ylempi AMK, kuntoutuksen ja liikunnan integraatio](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000001344)**, Turku University of Applied Sciences · Degree · Free · Online (Finland) · **100**
-- 🇫🇮 **[Sosiaali- ja terveysalan ylempi AMK, sosiaali- ja terveysalan kehittäminen ja johtaminen, verkko-opinnot](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000002225)**, Turku University of Applied Sciences · Degree · Free · Online (Finland) · **100**
-- 🇫🇮 **[Sosiaali- ja terveysalan ylempi AMK, terveyden edistäminen, verkko-opinnot](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000001665)**, Turku University of Applied Sciences · Degree · Free · Online (Finland) · **100**
-- 🇫🇮 **[Sosiaali- ja terveysalan ylempi AMK, terveyden ja hyvinvoinnin edistäminen, verkko-opinnot](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000012011)**, Turku University of Applied Sciences · Degree · Free · Online (Finland) · **100**
-- 🇫🇮 **[Sosiaali- ja terveysalan ylempi AMK, terveysteknologia](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000001538)**, Turku University of Applied Sciences · Degree · Free · Online (Finland) · **100**
+- 🇫🇮 **[Tradenomi (ylempi AMK), liiketoiminnan teknologiat](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000001058)**, Haaga-Helia University of Applied Sciences · Degree · Free · Online (Helsinki, Finland) · **100**
+- 🇫🇮 **[Economics and Business Administration, Doctor (3–4 years)](https://opintopolku.fi/konfo/en/koulutus/1.2.246.562.13.00000000000000002209)**, University of Oulu · Degree · Free · Online (Finland) · **97**
+- 🇸🇪 **[Bachelor Programme of Science in Nursing](https://www.mchs.se/arkiv/utbildning/utbildning/sjukskoterskeprogrammet.html)**, Ersta Sköndal University College · Degree · Free · Stockholm, Sweden · deadline 2027-04-15 · **97**
+- 🇸🇪 **[Bachelor/Master of Science in Social Work](https://www.mchs.se/arkiv/utbildning/utbildning/socionomprogrammet.html)**, Ersta Sköndal University College · Degree · Free · Stockholm, Sweden · deadline 2027-04-15 · **97**
+- 🇫🇮 **[Sairaanhoidon osaamisala](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000014273)**, Sataedu · Vocational qualification · Free · Kankaanpää, Finland · **96**
+- 🇫🇮 **[Doctoral Programme in One Health](https://opintopolku.fi/konfo/en/koulutus/1.2.246.562.13.00000000000000011499)**, University of Helsinki · Degree · Free · Finland · **96**
+- 🇫🇮 **[Doctoral Programme in Population Health and Human Behaviour](https://opintopolku.fi/konfo/en/koulutus/1.2.246.562.13.00000000000000011504)**, University of Helsinki · Degree · Free · Finland · **96**
+- 🇫🇮 **[Computer Science and Engineering, Bachelor and Master of Science (Technology) (3 years + 2 years)](https://opintopolku.fi/konfo/en/koulutus/1.2.246.562.13.00000000000000011061)**, University of Oulu · Degree · Free for EU/EEA citizens · Online (Finland) · **96**
 
 ## Deadlines coming up
 
 - 🇸🇪 **[Advanced dental materials](https://www.gu.se/en/study-gothenburg/7f7541de-b273-11f1-ae39-af21e21b4400)**, University of Gothenburg · Course · Free for EU/EEA citizens · Online (Sweden) · deadline 2026-12-15 · **88**
+- 🇸🇪 **[Service and Leadership in Hospitality Organisations](https://www.oru.se/utbildning/kurser/kurs/service-och-ledarskap-i-vardskapsorganisationer-m%e5073g)**, Örebro University · Course · Free for EU/EEA citizens · Online (Sweden) · deadline 2026-12-15 · **86**
 - 🇸🇪 **[Sound Engineering II, Basic Course](https://www.oru.se/utbildning/kurser/kurs/ljudteknik-ii-mg1013)**, Örebro University · Course · Free for EU/EEA citizens · Online (Sweden) · deadline 2026-12-18 · **89**
 - 🇸🇪 **[Art Education II for Teacher Education Students, Part A](http://www.du.se/redirect/course.aspx?language=en&code=GBP3MK&applicationcode=V3UY3)**, Dalarna University · Course · Free for EU/EEA citizens · Falun, Sweden · deadline 2026-12-28 · **84**
 - 🇸🇪 **[Later stage Master’s Programme in Physiotherapy](https://www.du.se/laterstage)**, Dalarna University · Degree · Free for EU/EEA citizens · Falun, Sweden · deadline 2026-12-31 · **98**
 - 🇸🇪 **[History III for Teacher Students for Upper Seconday School](http://www.du.se/redirect/course.aspx?language=en&code=GHI3JX&applicationcode=V3SRZ)**, Dalarna University · Course · Free for EU/EEA citizens · Falun, Sweden · deadline 2026-12-31 · **84**
-- 🇸🇪 **[International Master's Programme in Innovative Medicine](https://www.uu.se/en/study/programme?query=MIM2M)**, Uppsala University · Degree · Free for EU/EEA citizens · Uppsala, Sweden · deadline 2027-01-04 · **95**
 - 🇸🇪 **[Research Design and Research Method for Social Work](http://www.du.se/redirect/course.aspx?language=en&code=ASA26U&applicationcode=V3RQS)**, Dalarna University · Course · Free for EU/EEA citizens · Falun, Sweden · deadline 2027-01-04 · **85**
 - 🇸🇪 **[Swedish Language, Culture and Society V](https://www.mau.se/instance/3b751a8f-59c7-11f1-a257-0becf10e4232)**, Malmö University · Course · Free for EU/EEA citizens · Malmö, Sweden · deadline 2027-01-04 · **83**
 
