@@ -1,6 +1,6 @@
-# Learning radar, 2026-12-15
+# Learning radar, 2026-12-16
 
-10,554 courses, training programmes and degrees worth a look, out of 24,011 collected. 1,288 are new this week and 8 have a deadline in the next three weeks.
+10,563 courses, training programmes and degrees worth a look, out of 24,169 collected. 1,227 are new this week and 12 have a deadline in the next three weeks.
 
 **[Open the dashboard](https://girimohan.github.io/learning-radar/)** to filter by goal, field, cost, place and language.
 
@@ -24,8 +24,12 @@
 
 ## Deadlines coming up
 
-- 🇸🇪 **[Advanced dental materials](https://www.gu.se/en/study-gothenburg/7f7541de-b273-11f1-ae39-af21e21b4400)**, University of Gothenburg · Course · Free for EU/EEA citizens · Online (Sweden) · deadline 2026-12-15 · **88**
-- 🇸🇪 **[Service and Leadership in Hospitality Organisations](https://www.oru.se/utbildning/kurser/kurs/service-och-ledarskap-i-vardskapsorganisationer-m%e5073g)**, Örebro University · Course · Free for EU/EEA citizens · Online (Sweden) · deadline 2026-12-15 · **86**
+- 🇸🇪 **[Medicine, Computed Tomography, Technique, Methods and Diagnostics, Second Cycle, 15 Credits](https://www.oru.se/utbildning/kurser/kurs/medicin-avancerad-niva-datortomografi-teknik-metodik-och-diagnostik-mc094a)**, Örebro University · Course · Free for EU/EEA citizens · Örebro, Sweden · deadline 2026-12-16 · **91**
+- 🇸🇪 **[Medicine, Magnetic Resonance Tomography I, Technique, Methods and Diagnostics, Second Cycle](https://www.oru.se/utbildning/kurser/kurs/medicin-avancerad-niva-magnetisk-resonanstomografi-i-teknik-metodik-och-diagnostik-mc027a)**, Örebro University · Course · Free for EU/EEA citizens · Örebro, Sweden · deadline 2026-12-16 · **91**
+- 🇸🇪 **[Bioinformatics, AI and Network Biology for Precision Medicine and Health](https://www.oru.se/english/study/courses/course/bioinformatics-ai-and-network-biology-for-precision-medicine-and-health-mc811a)**, Örebro University · Course · Free for EU/EEA citizens · Online (Sweden) · deadline 2026-12-16 · **90**
+- 🇸🇪 **[Rules and Principles of Lawyers](https://www.oru.se/utbildning/kurser/kurs/advokatratt-ju132a)**, Örebro University · Course · Free for EU/EEA citizens · Online (Sweden) · deadline 2026-12-16 · **81**
+- 🇸🇪 **[BLS, Computed Tomography, Technique, Methods and Diagnostics, Second Cycle](https://www.oru.se/utbildning/kurser/kurs/bmlv-avancerad-niva-datortomografi-teknik-metodik-och-diagnostik-bl094a)**, Örebro University · Course · Free for EU/EEA citizens · Örebro, Sweden · deadline 2026-12-16 · **80**
+- 🇸🇪 **[BLS, Magnetic Resonance Tomography I, Technique, Methods and Diagnostics, Second Cycle](https://www.oru.se/utbildning/kurser/kurs/bmlv-avancerad-niva-magnetisk-resonanstomografi-i-teknik-metodik-och-diagnostik-bl027a)**, Örebro University · Course · Free for EU/EEA citizens · Örebro, Sweden · deadline 2026-12-16 · **80**
 - 🇸🇪 **[Sound Engineering II, Basic Course](https://www.oru.se/utbildning/kurser/kurs/ljudteknik-ii-mg1013)**, Örebro University · Course · Free for EU/EEA citizens · Online (Sweden) · deadline 2026-12-18 · **89**
 - 🇸🇪 **[Art Education II for Teacher Education Students, Part A](http://www.du.se/redirect/course.aspx?language=en&code=GBP3MK&applicationcode=V3UY3)**, Dalarna University · Course · Free for EU/EEA citizens · Falun, Sweden · deadline 2026-12-28 · **84**
 - 🇸🇪 **[Later stage Master’s Programme in Physiotherapy](https://www.du.se/laterstage)**, Dalarna University · Degree · Free for EU/EEA citizens · Falun, Sweden · deadline 2026-12-31 · **98**
