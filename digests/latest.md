@@ -1,6 +1,6 @@
 # Learning radar, 2026-12-21
 
-10,532 courses, training programmes and degrees worth a look, out of 26,779 collected. 868 are new this week and 20 have a deadline in the next three weeks.
+10,527 courses, training programmes and degrees worth a look, out of 26,774 collected. 872 are new this week and 20 have a deadline in the next three weeks.
 
 **[Open the dashboard](https://girimohan.github.io/learning-radar/)** to filter by goal, field, cost, place and language.
 
