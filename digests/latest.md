@@ -1,19 +1,18 @@
-# Learning radar, 2026-12-23
+# Learning radar, 2026-12-25
 
-10,531 courses, training programmes and degrees worth a look, out of 27,294 collected. 821 are new this week and 100 have a deadline in the next three weeks.
+10,534 courses, training programmes and degrees worth a look, out of 27,631 collected. 767 are new this week and 287 have a deadline in the next three weeks.
 
 **[Open the dashboard](https://girimohan.github.io/learning-radar/)** to filter by goal, field, cost, place and language.
 
 ## New this week
 
 - 🇫🇮 **[Liiketalouden ylempi AMK-tutkinto, turvallisuusala, aiempia ylemmän korkeakoulutason opintoja suorittaneille](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000013132)**, Laurea University of Applied Sciences · Degree · Free · Online (Espoo, Finland) · **100**
+- 🇸🇪 **[Master's Programme in Machine Learning, Systems and Control](http://www.lunduniversity.lu.se/lubas/i-uoh-lu-TAMSR/18935)**, Lund University · Degree · Free for EU/EEA citizens · Lund, Sweden · deadline 2027-01-15 · **99**
 - 🇫🇮 **[Kauneudenhoitoalan ylempi AMK-tutkinto, erillishaku aiemmin YAMK-opintoja suorittaneille](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000006781)**, Laurea University of Applied Sciences · Degree · Free · Online (Vantaa, Finland) · **98**
 - 🇫🇮 **[Matkailu- ja ravitsemisalan ylempi AMK-tutkinto, aiempia ylemmän korkeakoulutason opintoja suorittaneille](https://opintopolku.fi/konfo/fi/koulutus/1.2.246.562.13.00000000000000013129)**, Laurea University of Applied Sciences · Degree · Free · Online (Espoo, Finland) · **98**
 - 🇸🇪 **[Master Programme in Oral Health Sciences](https://ju.se/utbildning/valj-utbildning/program/program-pa-avancerad-niva/magisterprogram-i-oral-halsovetenskap-haor5/magisterprogram-i-oral-halsovetenskap-ht2027-ms119)**, Jönköping University · Degree · Free for EU/EEA citizens · No physical attendance required, Sweden · deadline 2027-04-15 · **96**
-- 🇸🇪 **[Master Programme on Quality Improvement and Leadership in Health and Welfare](https://ju.se/utbildning/valj-utbildning/program/program-pa-avancerad-niva/masterprogram-i-kvalitetsforbattring-och-ledarskap-inom-halsa-och-valfard-hakh5/masterprogram-i-kvalitetsforbattring-och-ledarskap-inom-halsa-och-valfard-ht2027-ms216)**, Jönköping University · Degree · Free for EU/EEA citizens · Jönköping, Sweden · deadline 2027-04-15 · **96**
 - 🇸🇪 **[Programme for Master of Social Science with a Major in Social Work](https://www.gu.se/en/study-gothenburg/ef8ca15a-ea45-11f1-ae17-7f153c9e4a91)**, University of Gothenburg · Degree · Free for EU/EEA citizens · Göteborg, Sweden · deadline 2027-05-31 · **96**
 - 🇸🇪 **[Master of Science Programme in Healthcare Counselling](http://www.lunduniversity.lu.se/lubas/i-uoh-lu-SAHSK/82507)**, Lund University · Degree · Free for EU/EEA citizens · Helsingborg, Sweden · deadline 2027-03-15 · **95**
-- 🇸🇪 **[Master's Programme in Machine Learning, Systems and Control](http://www.lunduniversity.lu.se/lubas/i-uoh-lu-TAMSR/18935)**, Lund University · Degree · Free for EU/EEA citizens · Lund, Sweden · deadline 2027-01-15 · **95**
 - 🇸🇪 **[Specialist Nursing Programme, Anesthetic Nursing](http://www.lunduniversity.lu.se/lubas/i-uoh-lu-VASAS/27911)**, Lund University · Degree · Free for EU/EEA citizens · Lund, Sweden · deadline 2027-03-15 · **95**
 - 🇸🇪 **[Specialist Nursing Programme, Intensive Care](http://www.lunduniversity.lu.se/lubas/i-uoh-lu-VASIS/27931)**, Lund University · Degree · Free for EU/EEA citizens · Lund, Sweden · deadline 2027-03-15 · **95**
 - 🇸🇪 **[Specialist Nursing Programme, Operating Room Nursing](http://www.lunduniversity.lu.se/lubas/i-uoh-lu-VASOS/27941)**, Lund University · Degree · Free for EU/EEA citizens · Lund, Sweden · deadline 2027-03-15 · **95**
@@ -21,6 +20,7 @@
 - 🇸🇪 **[Early Years Education Program for Professionals in Child Care](https://lnu.se/en/education)**, Linnaeus University (Kalmar Växjö) · Degree · Free for EU/EEA citizens · Växjö, Sweden · deadline 2027-03-15 · **95**
 - 🇸🇪 **[Environmental Risk Analysis with specialization in contaminated areas, Master Programme](https://lnu.se/en/education)**, Linnaeus University (Kalmar Växjö) · Degree · Free for EU/EEA citizens · Kalmar, Sweden · deadline 2027-04-15 · **94**
 - 🇸🇪 **[Learning, Communication and Information Technology, Master's Programme](https://www.gu.se/en/study-gothenburg/83d3dd98-f7b4-11f1-9b7e-aeb7ee084152)**, University of Gothenburg · Degree · Free for EU/EEA citizens · Online (Sweden) · deadline 2027-08-29 · **94**
+- 🇸🇪 **[Bachelor’s Programme in Industrial Design](https://www.konstfack.se/sv/Utbildning/Kandidatprogram/Industridesign-180-hp/)**, Konstfack - University College of Arts, Crafts and Design · Degree · Free for EU/EEA citizens · Stockholm, Sweden · deadline 2027-03-01 · **94**
 
 ## Deadlines coming up
 
